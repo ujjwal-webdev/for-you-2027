@@ -90,3 +90,5 @@ git push
 Note: this repository is public (required for free GitHub Pages), so
 anyone who finds the repo can see the photos in it. The site link itself
 is public to anyone who has it.
+
+<!-- redeploy trigger 2026-12-31 -->
