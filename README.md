@@ -43,13 +43,10 @@ Slots:
 | `adidas-spezial` | Adidas Spezial gift polaroid |
 | `coach-bag` | Coach bag gift polaroid |
 | `celebrations` | "Lots of little celebrations" polaroid (idea card) |
-| `skydiving` | "Skydiving together" polaroid (idea card) |
 | `dreams` | "Cheering for your dreams" polaroid (idea card) |
 | `arcade` | "Arcade games date" polaroid (idea card) |
 | `photo-album` | "A photo album of us" polaroid (idea card) |
-| `scuba` | "Scuba diving together" polaroid (idea card) |
 | `future` | "Building our future, step by step" polaroid (idea card) |
-| `disneyland` | "Disneyland with you" polaroid (idea card) |
 | `fair` | "The fair and the giant wheel" polaroid (idea card) |
 
 Tips:

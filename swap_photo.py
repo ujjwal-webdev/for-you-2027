@@ -31,13 +31,10 @@ SLOTS = {
     "adidas-spezial": "PHOTO SLOT: her Adidas Spezial gift",
     "coach-bag": "PHOTO SLOT: her Coach bag",
     "celebrations": "PHOTO SLOT: little celebrations",
-    "skydiving": "PHOTO SLOT: skydiving together",
     "dreams": "PHOTO SLOT: supporting dreams",
     "arcade": "PHOTO SLOT: arcade games date",
     "photo-album": "PHOTO SLOT: photo album of us",
-    "scuba": "PHOTO SLOT: scuba diving together",
     "future": "PHOTO SLOT: building our future",
-    "disneyland": "PHOTO SLOT: Disneyland together",
     "fair": "PHOTO SLOT: fair festival and the giant wheel",
 }
 
