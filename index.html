@@ -464,25 +464,18 @@
           linear-gradient(170deg, #fff8f1, #ffe9f0);
       }
       .vision .polaroid .photo { border-radius: 8px; }
-      .vision .polaroid .caption { color: #8a3550; padding-right: 40px; padding-left: 8px; }
+      .vision .polaroid .caption { color: #8a3550; padding-right: 24px; padding-left: 8px; }
       .vision .polaroid .back .note { color: #7c3752; }
       .vision .polaroid .tape { background: rgba(244, 160, 190, 0.72); border-radius: 2px; }
       .vision .polaroid:nth-child(even) .tape { background: rgba(250, 205, 160, 0.78); transform: translateX(-50%) rotate(3deg); }
       .vision .polaroid:nth-child(3n) .tape { background: rgba(190, 224, 200, 0.78); }
+      /* Quiet flip hint: a small soft arrow in the corner, no badge, no motion.
+         The whole card stays the tap target (see the polaroid click handler). */
       .vision .polaroid::before {
-        content: "\21BB" / ""; position: absolute; right: 8px; bottom: 10px; z-index: 4;
-        width: 34px; height: 34px; display: grid; place-items: center;
-        border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.9);
-        background: radial-gradient(circle at 35% 30%, #ef8299, #c94f6d 70%);
-        color: #fff; font-size: 19px; line-height: 1;
-        box-shadow: 0 8px 18px rgba(184, 58, 94, 0.45);
+        content: "\21BB" / ""; position: absolute; right: 10px; bottom: 8px; z-index: 4;
+        width: 18px; height: 18px; display: grid; place-items: center;
+        color: rgba(184, 58, 94, 0.4); font-size: 14px; line-height: 1;
         pointer-events: none;
-        animation: flipHint 2.4s ease-in-out infinite;
-      }
-      @keyframes flipHint {
-        0%, 55%, 100% { transform: rotateY(0deg) scale(1); }
-        18% { transform: rotateY(180deg) scale(1.14); }
-        36% { transform: rotateY(360deg) scale(1); }
       }
       .vision .grid-featured .polaroid::after {
         content: ""; position: absolute; top: 9px; left: 12px; z-index: 4;
@@ -524,7 +517,7 @@
       .vision-end .end-line { color: #b83a5e; }
       .vision-end .end-sub { color: #96506b; }
       .vision-end .btn-ghost { color: #8a3550; border-color: rgba(184, 58, 94, 0.45); background: rgba(255,255,255,0.55); }
-      @media (prefers-reduced-motion: reduce) { .deco, .vision .polaroid::before { animation: none !important; } }
+      @media (prefers-reduced-motion: reduce) { .deco { animation: none !important; } }
 
       @media (max-width: 560px) {
         .stage { padding-top: 56px; }
