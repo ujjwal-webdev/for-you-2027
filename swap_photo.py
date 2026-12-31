@@ -30,12 +30,9 @@ SLOTS = {
     "you-and-me": "PHOTO SLOT: the two of them, centre of the board",
     "adidas-spezial": "PHOTO SLOT: her Adidas Spezial gift",
     "coach-bag": "PHOTO SLOT: her Coach bag",
-    "celebrations": "PHOTO SLOT: little celebrations",
-    "dreams": "PHOTO SLOT: supporting dreams",
-    "arcade": "PHOTO SLOT: arcade games date",
-    "photo-album": "PHOTO SLOT: photo album of us",
-    "future": "PHOTO SLOT: building our future",
-    "fair": "PHOTO SLOT: fair festival and the giant wheel",
+    "carolina-herrera-la-bomba": "PHOTO SLOT: her La Bomba perfume gift",
+    "lancome-la-vie-est-belle": "PHOTO SLOT: her La vie est belle perfume gift",
+    "puma-speedcat-ballet": "PHOTO SLOT: her Speedcat ballet flats gift",
 }
 
 DATA_URI = re.compile(r"data:image/[a-zA-Z0-9.+-]+;base64,[A-Za-z0-9+/=]+")
